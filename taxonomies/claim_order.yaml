@@ -1,0 +1,15 @@
+name: claim_order
+task_description: "Classify the message by its structure."
+run_hypotheses: [h1, h2]
+test_cases: test_cases/claim_order.csv
+
+# Neutral single-field classification: nonce labels carry no prior, so the model
+# must consult the definition to classify. This makes definition *placement*
+# (system prompt vs. schema) the variable under test. The labels_only control
+# condition certifies neutrality: if accuracy with bare labels (no definitions
+# anywhere) is near chance, the taxonomy holds no leak.
+categories:
+  tomil: "states the conclusion first, then gives the supporting reason(s)"
+  varek: "gives the supporting reason(s) first, then states the conclusion"
+  selmo: "states the conclusion with no supporting reason at all"
+  drava: "gives reason(s) but never states the conclusion outright; it is left implied"

@@ -1,0 +1,26 @@
+# Allow-list mode: only src/, taxonomies/, test_cases/, and tests/ are tracked
+# for now. Everything else (paper, reports, LaTeX build, project config) stays
+# untracked until we're ready to publish those too.
+*
+
+!/src/
+!/src/**
+!/taxonomies/
+!/taxonomies/**
+!/test_cases/
+!/test_cases/**
+!/tests/
+!/tests/**
+!/.gitignore
+!/config.yaml
+!/pyproject.toml
+!/poetry.lock
+
+# Still exclude cache/build artifacts even inside the allowed directories.
+**/__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.coverage
+htmlcov/
+.DS_Store

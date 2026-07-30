@@ -1,0 +1,35 @@
+taxonomies_dir: taxonomies/
+
+models:
+  - id: gpt-4.1
+    provider: openai
+  - id: gpt-5.4
+    provider: openai
+    reasoning: none
+  - id: gpt-5.4
+    provider: openai
+    reasoning: medium
+  - id: gpt-5.5
+    provider: openai
+    reasoning: none
+  - id: gpt-5.5
+    provider: openai
+    reasoning: medium
+  - id: claude-haiku-4-5
+    provider: anthropic
+  - id: claude-sonnet-4-6
+    provider: anthropic
+    thinking: none
+  - id: claude-sonnet-4-6
+    provider: anthropic
+    thinking: medium
+  - id: claude-opus-4-8
+    provider: anthropic
+    thinking: none
+  - id: claude-opus-4-8
+    provider: anthropic
+    thinking: medium
+
+
+reports:
+  output_dir: reports/

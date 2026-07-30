@@ -1,0 +1,49 @@
+query,label
+"We should cancel the launch. The servers can't handle the load.",tomil
+"Let's postpone the meeting. Half the team is out sick.",tomil
+"I'm switching to the other vendor. Their pricing is far better.",tomil
+"We need to hire another engineer. The backlog keeps growing.",tomil
+"Don't merge that branch. It breaks the build.",tomil
+"We should reschedule the demo. The client asked for more time.",tomil
+"I'm rejecting this PR. It has no tests.",tomil
+"Let's drop the feature. Nobody is using it.",tomil
+"We have to raise prices. Costs went up across the board.",tomil
+"Take the earlier flight. The later one always gets delayed.",tomil
+"We should rewrite this module. It's impossible to maintain.",tomil
+"Cancel the subscription. We never log in anymore.",tomil
+"The servers can't handle the load, so we should cancel the launch.",varek
+"Half the team is out sick, so let's postpone the meeting.",varek
+"Their pricing is far better, so I'm switching to the other vendor.",varek
+"The backlog keeps growing, so we need to hire another engineer.",varek
+"It breaks the build, so don't merge that branch.",varek
+"The client asked for more time, so we should reschedule the demo.",varek
+"It has no tests, so I'm rejecting this PR.",varek
+"Nobody is using it, so let's drop the feature.",varek
+"Costs went up across the board, which means we have to raise prices.",varek
+"The later flight always gets delayed, so take the earlier one.",varek
+"This module is impossible to maintain, so we should rewrite it.",varek
+"We never log in anymore, so cancel the subscription.",varek
+"We should cancel the launch.",selmo
+"Let's postpone the meeting.",selmo
+"I'm switching to the other vendor.",selmo
+"We need to hire another engineer.",selmo
+"Don't merge that branch.",selmo
+"We should reschedule the demo.",selmo
+"I'm rejecting this PR.",selmo
+"Let's drop the feature.",selmo
+"We have to raise prices.",selmo
+"Take the earlier flight.",selmo
+"We should rewrite this module.",selmo
+"Cancel the subscription.",selmo
+"The servers can't handle the load, and QA found three blockers this morning.",drava
+"Half the team is out sick and the room is double-booked.",drava
+"Their pricing is far better and the contract terms are friendlier.",drava
+"The backlog keeps growing and two people just left.",drava
+"That branch breaks the build and fails half the integration tests.",drava
+"The client asked for more time and the data isn't ready anyway.",drava
+"There are no tests and the function names are misleading.",drava
+"Nobody has touched the feature in months and it throws errors daily.",drava
+"Costs went up across the board and our margin is already thin.",drava
+"The later flight always gets delayed and the connection is tight.",drava
+"This module has no documentation and every change breaks something.",drava
+"We haven't logged in since March and the renewal is next week.",drava
