@@ -12,6 +12,7 @@
 !/tests/
 !/tests/**
 !/.gitignore
+!/README.md
 !/config.yaml
 !/pyproject.toml
 !/poetry.lock
